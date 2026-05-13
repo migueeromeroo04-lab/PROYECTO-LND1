@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>El Rincón de Chema | Contacto</title>
+  <link rel="stylesheet" href="/css/style.css" />
+</head>
+
+<body>
+  <header>
+    <div class="container nav">
+      <div class="brand">
+        <!-- Escudo real -->
+        <img
+          class="club-logo"
+          src="/imagenes/escudo.png"
+          alt="Escudo de la UD Las Palmas" />
+        El Rincón de Chema
+      </div>
+
+      <nav class="menu" aria-label="Navegación principal">
+        <a href="/pagina/indice.html">Inicio</a>
+        <a href="/pagina/quienes somos.html">Quiénes somos</a>
+        <a class="active" href="/pagina/contacto.html">Contacto</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- HERO con foto real -->
+    <section class="hero">
+      <img
+        class="hero-photo"
+        src="https://commons.wikimedia.org/wiki/Special:FilePath/Vista_nocturna_del_EGC.JPG"
+        alt="Vista nocturna del Estadio de Gran Canaria" />
+      <div class="hero-content">
+        <h1>Contacto</h1>
+        <p>Escríbenos y te respondemos lo antes posible. Abajo tienes el mapa con la ubicación.</p>
+        <span class="badge"></span>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2>Formulario</h2>
+
+      <div class="card">
+        <!-- Comentario importante: action="#" vale para entregar sin backend -->
+        <p class="small">Los campos con * son obligatorios.</p>
+        <span class="autor-js">Autor: MIGUEL ROMERO López y José Ávila</span>
+        <p class="small"><strong>Validación con JavaScript:</strong> el formulario comprueba nombre, correo, motivo y privacidad antes de enviarse.</p>
+
+        <form id="formContacto" action="#" method="post">
+          <div class="row">
+            <div>
+              <label for="nombre">Nombre *</label>
+              <input id="nombre" name="nombre" type="text" placeholder="Tu nombre" required />
+            </div>
+
+            <div>
+              <label for="apellidos">Apellidos</label>
+              <input id="apellidos" name="apellidos" type="text" placeholder="Tus apellidos" />
+            </div>
+          </div>
+
+          <div>
+            <label for="email">Correo electrónico *</label>
+            <input id="email" name="email" type="email" placeholder="tucorreo@ejemplo.com" required />
+          </div>
+
+          <div>
+            <label for="motivo">Motivo *</label>
+            <select id="motivo" name="motivo" required>
+              <option value="" selected disabled>Selecciona una opción</option>
+              <option value="info">Pedir información</option>
+              <option value="productos">Productos</option>
+              <option value="colaboracion">Colaboración</option>
+              <option value="otro">Otro</option>
+            </select>
+          </div>
+
+          <fieldset>
+            <legend>¿Cómo prefieres que te respondamos? (radio) *</legend>
+            <div class="inline">
+              <label><input type="radio" name="respuesta" value="email" required /> Email</label>
+              <label><input type="radio" name="respuesta" value="telefono" /> Teléfono</label>
+              <label><input type="radio" name="respuesta" value="whatsapp" /> WhatsApp</label>
+            </div>
+          </fieldset>
+
+          <fieldset>
+            <legend>Aceptaciones (checkbox)</legend>
+            <div class="inline">
+              <label><input type="checkbox" name="novedades" value="si" /> Quiero recibir novedades</label>
+              <label><input id="privacidad" type="checkbox" name="privacidad" value="acepto" required /> Acepto la política de privacidad *</label>
+            </div>
+          </fieldset>
+
+          <div>
+            <label for="mensaje">Mensaje</label>
+            <textarea id="mensaje" name="mensaje" placeholder="Escribe aquí tu mensaje..."></textarea>
+          </div>
+
+          <button class="btn" type="submit">Enviar</button>
+        </form>
+        <p id="avisoFormulario" class="aviso" aria-live="polite"></p>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2>Mapa</h2>
+      <div class="card">
+        <p class="small">Ubicación: Calle Mister Blisse nº 6 (Las Palmas de Gran Canaria).</p>
+
+        <!-- Comentario importante: Google Maps embebido por dirección -->
+        <iframe
+          class="map"
+          loading="lazy"
+          allowfullscreen
+          referrerpolicy="no-referrer-when-downgrade"
+          src="https://www.google.com/maps?q=Calle%20Mister%20Blisse%206%2C%20Las%20Palmas%20de%20Gran%20Canaria&output=embed">
+        </iframe>
+      </div>
+    </section>
+
+    <footer>© 2026 · El Rincón de Chema · </footer>
+  </main>
+  <script src="../java script/app.js"></script>
+</body>
+</html>

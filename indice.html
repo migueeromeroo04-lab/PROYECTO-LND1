@@ -1,0 +1,161 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>El Rincón de Chema | Inicio</title>
+  <link rel="stylesheet" href="/css/style.css" />
+</head>
+
+<body>
+  <header>
+    <div class="container nav">
+      <div class="brand">
+        <!-- Escudo real (Wikimedia Commons) -->
+        <img
+          class="club-logo"
+          src="/imagenes/escudo.png"
+          alt="Escudo de la UD Las Palmas" />
+        El Rincón de Chema
+      </div>
+
+      <nav class="menu" aria-label="Navegación principal">
+        <a class="active" href="/pagina/indice.html">Inicio</a>
+         <a class="active" href="/pagina/quienes somos.html">Quiénes somos</a>
+        <a href="/pagina/contacto.html">Contacto</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- HERO con foto real -->
+    <section class="hero">
+      <img
+        class="hero-photo"
+        src="https://commons.wikimedia.org/wiki/Special:FilePath/Estadio_de_Gran_Canaria_7-1-2017.jpg"
+        alt="Panorámica del Estadio de Gran Canaria" />
+
+      <div class="hero-content">
+        <h1>Pasión amarilla desde Canarias</h1>
+        <p>
+          Bienvenido a <strong>El Rincón de Chema</strong>: una web dedicada a la UD Las Palmas,
+          su afición y el ambiente del Estadio de Gran Canaria.
+        </p>
+      </div>
+    </section>
+    <!-- CARRUSEL con fotos reales -->
+    <section class="section">
+      <h2>Carrusel</h2>
+
+     <div class="carousel card">
+  <div class="carousel-window" aria-label="Carrusel de contenidos">
+    <div class="carousel-track" id="track">
+
+      <div class="slide">
+        <img class="slide-img"
+             src="https://commons.wikimedia.org/wiki/Special:FilePath/Estadio_de_Gran_Canaria_7-1-2017.jpg"
+             alt="Estadio de Gran Canaria (vista panorámica)" />
+        <h3>Slide 1: El estadio</h3>
+        <p>Una parte clave del club: el ambiente, la grada y los días de partido.</p>
+      </div>
+
+      <div class="slide">
+        <img class="slide-img"
+             src="https://commons.wikimedia.org/wiki/Special:FilePath/EstadiodeGranCanaria.JPG"
+             alt="Partido en el Estadio de Gran Canaria" />
+        <h3>Slide 2: Día de partido</h3>
+        <p>Foto real durante un encuentro</p>
+      </div>
+
+      <div class="slide">
+        <img class="slide-img"
+             src="https://commons.wikimedia.org/wiki/Special:FilePath/Vista_nocturna_del_EGC.JPG"
+             alt="Vista nocturna del Estadio de Gran Canaria" />
+        <h3>Slide 3: Nocturna</h3>
+        <p>Otra foto real del estadio por la noche, haciendo ver que la afición siempre está con el equipo.</p>
+      </div>
+
+    </div>
+  </div>
+</div>
+
+
+        <div class="carousel-controls">
+          <button class="btn" id="prev" type="button">Anterior</button>
+          <div class="dots" id="dots" aria-label="Indicadores del carrusel"></div>
+          <button class="btn alt" id="next" type="button">Siguiente</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- PORTFOLIO con miniaturas reales -->
+    <section class="section">
+      <h2>Portfolio</h2>
+
+      <div class="portfolio">
+        <article class="card project">
+          <img class="thumb-img"
+               src="https://commons.wikimedia.org/wiki/Special:FilePath/Estadio_de_Gran_Canaria_7-1-2017.jpg"
+               alt="Proyecto: Sección estadio" />
+          <div>
+            <h3>Sección 1: Estadio</h3>
+            <p>Contenido sobre el estadio y el ambiente.</p>
+          </div>
+        </article>
+
+        <article class="card project">
+          <img class="thumb-img"
+               src="https://commons.wikimedia.org/wiki/Special:FilePath/EstadiodeGranCanaria.JPG"
+               alt="Proyecto: Sección partidos" />
+          <div>
+            <h3>Sección 2: Partidos</h3>
+            <p>contenido tipo crónica y momentos importantes.</p>
+          </div>
+        </article>
+
+        <article class="card project">
+          <img class="thumb-img"
+               src="https://commons.wikimedia.org/wiki/Special:FilePath/Vista_nocturna_del_EGC.JPG"
+               alt="Proyecto: Sección galería" />
+          <div>
+            <h3>Sección 3: Galería</h3>
+            <p>Galería con fotos reales para dar calidad al proyecto.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+
+    <!-- EJEMPLOS SENCILLOS DE JAVASCRIPT - FASE 5 -->
+    <section class="section">
+      <h2>Ejemplos sencillos de JavaScript</h2>
+      <div class="grid">
+        <article class="card item">
+        
+          <h3> Modo oscuro</h3>
+          <p>Este botón cambia el aspecto de la página para aquellos que sufren de vista.</p>
+          <div class="demo-js">
+            <button class="btn" id="btnModoOscuro" type="button">Activar modo oscuro</button>
+          </div>
+        </article>
+
+        <article class="card item">
+          
+          <h3>Fecha actual</h3>
+          <p></p>
+          <div class="demo-js">
+            <span>Hoy es:</span>
+            <span class="fecha" id="fechaActual"></span>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <footer>
+      © 2026 · El Rincón de Chema
+    </footer>
+  </main>
+
+  <script src="../java script/app.js"></script>
+</body>
+</html>
